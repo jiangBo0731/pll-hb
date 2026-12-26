@@ -1,0 +1,40 @@
+# Local project notes and machine-specific settings
+/memory.md
+/AGENTS.md
+/local/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Raw measurements and generated runs stay on the local machine
+/data/raw/*
+!/data/raw/.gitkeep
+/runs/*
+!/runs/.gitkeep
+*.mat
+*.fig
+*.log
+*.raw
+*.trn
+*.psf
+*.psfxl
+psf/
+*.sp
+*.scs
+*.cds
+*.lib
+
+# MATLAB autosave, caches and build products
+*.asv
+*.autosave
+*.m~
+*.mlx~
+*.mex*
+*.slxc
+slprj/
+codegen/
+matlab_crash_dump.*
+octave-workspace
